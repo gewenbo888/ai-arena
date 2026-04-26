@@ -3,7 +3,7 @@ export type Lang = "en" | "zh";
 export const translations = {
   en: {
     title: "AI Model Arena",
-    subtitle: "31 frontier AI models scored across 8 dimensions — reasoning, coding, math, multimodal, speed, cost, context, safety. Side-by-side comparison and dynamic ranking.",
+    subtitle: "43 frontier AI models scored across 8 dimensions — reasoning, coding, math, multimodal, speed, cost, context, safety. Side-by-side comparison and dynamic ranking. Updated April 2026.",
     rank: "Rank",
     name: "Model",
     company: "Company",
@@ -52,7 +52,7 @@ export const translations = {
   },
   zh: {
     title: "AI 模型竞技场",
-    subtitle: "31款前沿AI模型，按8个维度综合评分——推理、编程、数学、多模态、速度、成本、上下文、安全。支持并排对比与动态排名。",
+    subtitle: "43款前沿AI模型，按8个维度综合评分——推理、编程、数学、多模态、速度、成本、上下文、安全。支持并排对比与动态排名。更新于2026年4月。",
     rank: "排名",
     name: "模型",
     company: "厂商",
